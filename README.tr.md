@@ -2,7 +2,7 @@
 
 # Güvenli Tıbbi Kayıtlar: AES-256 + RSA-2048 + Dijital İmza
 
-Hasta kayıtlarını **hibrit şifreleme** ile koruyan ve bütünlüğünü **dijital imza** ile doğrulayan küçük bir komut satırı uygulaması. Kriptoloji ve Bilgi Güvenliği dersi (Bitlis Eren Üniversitesi) projesi olarak Python ve PyCryptodome ile yazıldı.
+Hasta kayıtlarını **hibrit şifreleme** ile koruyan ve bütünlüğünü **dijital imza** ile doğrulayan küçük bir komut satırı uygulaması. Kriptoloji ve Bilgi Güvenliği dersi projesi olarak Python ve PyCryptodome ile yazıldı.
 
 > Eğitim amaçlı bir demodur; üretim ya da tıbbi kullanıma uygun bir sistem değildir. Aşağıdaki sınırlılıklara bakın.
 
