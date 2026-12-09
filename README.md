@@ -2,7 +2,7 @@
 
 # Secure Medical Records: AES-256 + RSA-2048 + Digital Signature
 
-A small command-line application that protects patient records with **hybrid encryption** and checks their integrity with a **digital signature**. Written in Python with PyCryptodome as a course project for Cryptology and Information Security (Bitlis Eren University).
+A small command-line application that protects patient records with **hybrid encryption** and checks their integrity with a **digital signature**. Written in Python with PyCryptodome as a course project for Cryptology and Information Security.
 
 > Educational demo, not a production or medical-grade system. See the limitations below.
 
